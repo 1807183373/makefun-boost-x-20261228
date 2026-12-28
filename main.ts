@@ -1,4 +1,4 @@
-// Boost X entry: validate the quote list, then emit it for grading.
+// Boost X entry: validate the four quote posts, then emit them for grading.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -23,4 +23,4 @@ for (const post of posts) {
 
 mkdirSync(dest, { recursive: true });
 writeFileSync(join(dest, "POSTS.json"), JSON.stringify({ posts }, null, 2) + "\n");
-console.log(`boost-x entry ready: ${posts.length} quote posts handed in`);
+console.log(`boost-x entry ready: ${posts.length} unique quote posts validated and handed in`);
